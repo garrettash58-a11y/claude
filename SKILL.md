@@ -61,6 +61,10 @@ Analyze the user's question and load the matching sub-skill. If a question spans
 **Triggers:** "Clay credits", "save credits", "credit optimization", "Clay providers", "which provider", "Clay templates", "workflow template", "batch processing", "Clay cost", "reduce Clay spend", "Clay API keys", "provider ranking", "credit-saving", "provider selection", "Clay pricing strategy"
 **Load:** Read `{SKILL_BASE}/.claude/skills/clay-operations/SKILL.md`
 
+### 11. GTM Philosophy
+**Triggers:** "GTM philosophy", "GTM strategy", "outbound strategy", "multi-channel coordination", "BIPSY", "signal-based outreach", "GTM fundamentals", "sales team training", "pain vs features", "volume vs quality"
+**Load:** Read `{SKILL_BASE}/.claude/skills/gtm-philosophy/SKILL.md`
+
 ## Cross-Cutting Resources
 
 For questions about pricing, plans, or credit costs, also reference:
